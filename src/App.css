@@ -1,0 +1,106 @@
+body {
+margin: 0; 
+padding: 0; 
+box-sizing: border-box; 
+background-color: #f1f1f1;
+background-repeat: repeat;
+}
+.header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 1rem 2rem; 
+background-color: #557fda;
+color: white;
+width: 95.3%;
+height: 60px;
+}
+.button {
+font-size: 1rem;
+padding: 0.5rem 1rem;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+.button {
+background-color: #ff5733;
+color: white;
+}
+.button:hover {
+background-color: #e04e2a;
+}
+.brand-filter-container {
+    padding: 10px;
+    border-right: 1px solid #ccc;
+}
+.brand-options-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.brand-filter {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: #f8f9fa; 
+    border-bottom: 1px solid #dee2e6; 
+}
+.controls {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 15px; 
+    align-items: center;
+}
+.search-form {
+    display: flex;
+    border: 1px solid #ced4da; 
+    border-radius: 0.25rem; 
+    overflow: hidden; 
+}
+.search-form input[type="text"] {
+    padding: 10px 15px;
+    border: none; 
+    flex-grow: 1; 
+    font-size: 1rem;
+    outline: none; 
+}
+.search-form button[type="submit"] {
+    background-color: #007bff; 
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s ease;
+}
+.search-form button[type="submit"]:hover {
+    background-color: #0056b3; 
+}
+#style-filter,
+#size-filter {
+    padding: 10px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    background-color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    appearance: none; 
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23000000%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13%205.1L146.2%20227.4%2018.4%2074.5c-6.8-6.8-17.7-6.8-24.5%200s-6.8%2017.7%200%2024.5l137.9%20137.9c6.8%206.8%2017.7%206.8%2024.5%200l137.9-137.9c6.9-6.8%206.9-17.7%200-24.5a17.8%2017.8%200%200%200-12.8-5.1z%22%2F%3E%3C%2Fsvg%3E');
+    background-repeat: no-repeat;
+    background-position: right 10px top 50%;
+    background-size: 10px;
+    padding-right: 30px; 
+}
+@media (max-width: 576px) {
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .search-form {
+        width: 100%;
+    }
+    #style-filter,
+    #size-filter {
+        width: 100%;
+    }
+}

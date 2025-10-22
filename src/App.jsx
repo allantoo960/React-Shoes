@@ -1,10 +1,16 @@
 import Header from './components/Header';
 import './App.css';
-import BrandList from './components/BrandList';
-function App() {  return (
-    <div className="App">
+import BrandFilter from './components/BrandFilter';
+import BrandLIst from './components/BrandList';
+
+function App() {   
+ 
+  
+  return (      
+     <div className="App">
       <Header />
-      <BrandList/>
+      <BrandFilter/>
+      <BrandLIst/>
     </div>
   );
 }
